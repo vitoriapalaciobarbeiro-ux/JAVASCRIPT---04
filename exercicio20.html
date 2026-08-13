@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+         function somar(lista){
+         var soma = 0
+         for(c of lista){
+            soma += c
+            }
+        alert("A soma total dos preços equivale a: " + soma)
+        }
+
+        function verificar(lista){
+         var somar = 0
+         for(c of lista){
+            if(c >= 100 && c <= 199){
+            c = c * 0.9
+            somar += c
+            }
+            else if(c >= 200){
+            c = c * 0.8
+            somar += c
+            }
+            else{
+                somar += c
+            }
+          }
+         alert("A soma dos preços com desconto equivale a: " + somar)
+        }
+
+
+        var lista1 = [200, 400, 500, 100, 220]
+        somar(lista1)
+        verificar(lista1)
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

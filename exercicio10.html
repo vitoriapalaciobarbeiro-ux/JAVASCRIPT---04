@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function calcular_media (num1,num2){
+            var media = (num1 + num2) / 2
+            return media
+        }
+
+        function situacao(valor){
+            if(valor >= 6 && valor <= 10){
+                alert("Você foi aprovado! ")
+            }
+            else if(valor < 0 || valor > 10){
+                alert("Só são perimitidas notas entre 0 e 10")
+            }
+            else{
+                alert("Você foi reprovado!")
+            }
+        }
+
+        var numero1 = Number(prompt("Qual o primeiro número? "))
+        var numero2 = Number(prompt("Qual o segundo número? "))
+        var resultado = calcular_media(numero1,numero2)
+        situacao(resultado)
+
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function calcular(num1,num2, sinal){
+            if(sinal == "+"){
+            var soma = num1 + num2
+            alert("O resultado da soma é: " + soma)
+            }
+            else if(sinal == "-"){
+            var subtracao = num1 - num2
+            alert("O resultado da subtração é: " + subtracao)
+            }
+            else if(sinal == "*"){
+            var multiplicacao = num1 * num2
+            alert("O resultado da multiplicação é: " + multiplicacao)
+            }
+            else if(sinal == "/"){
+            var divisao = num1 / num2
+            alert("O resultado da divisão é: " + divisao)     
+           }
+           else{
+            alert("Siga corretamente as instruções! ")
+           }
+        }
+
+
+        var numero1 = Number(prompt("Qual o primeiro número? "))
+        var numero2 = Number(prompt("Qual o segundo número? "))
+        var simbolo = prompt("Qual operação será realizada? Opções: + , - , * , /")
+        calcular(numero1,numero2,simbolo)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

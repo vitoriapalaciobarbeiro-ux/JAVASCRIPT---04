@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+           
+         function situacao(lista){
+            var aprovados = 0
+            for(valor of lista){
+            if(valor >= 6 && valor <= 10){
+                aprovados += 1
+            }
+          }
+          return aprovados
+        }
+
+        var lista1 = [2, 4, 5, 9, 10, 8, 7, 10]
+        var resultado = situacao(lista1)
+        alert("O total de estudantes aprovados foi de: " + resultado)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

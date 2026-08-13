@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function verificar(){
+        var tentativas = 0
+        while(tentativas < 4){
+        var user = prompt("Digite o nome de usuário: ")
+        var password = Number(prompt("Digite sua senha: "))
+        if(user == "usuário" && password=="333"){
+            alert("Acesso Liberado!")
+            break
+        }
+        else{
+            alert("Acesso Negado!")
+            tentativas += 1
+        }
+       }
+       if(tentativas > 3){
+        alert("Acesso Bloqueado!")
+       }
+    }
+    verificar()
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
